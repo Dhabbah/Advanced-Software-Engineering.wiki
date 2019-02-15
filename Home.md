@@ -20,12 +20,12 @@ For this lab exercise 3, we will use API files again, and then we are going to s
 - Create the login & register page.
 
 # Design/Implementation
-In order to install all the requirements, we are going to use NPM. After we create a new project using Angualrjs CLI in WebStorm, we use the Terminal section for writing NPM commands. To install bootstrap, jquery and popper, we are going to use the following commands.
+First, in order to install all the requirements, we are going to use NPM. After we create a new project using Angualrjs CLI in WebStorm, we use the Terminal section for writing NPM commands. To install bootstrap, jquery and popper, we are going to use the following commands.
 ```sh
-# npm install bootstrap
-# npm install jquery poppoer.js --save
+$ npm install bootstrap
+$ npm install jquery poppoer.js --save
 ```
-Then we are going to open angular.json to add them there. we we find styles and scripts, we replace them by the following code.
+Then we are going to open angular.json to add them there. After finding styles and scripts, we replace them by the following code.
 
 ```sh
    "styles": [
@@ -38,5 +38,19 @@ Then we are going to open angular.json to add them there. we we find styles and 
               "./node_modules/bootstrap/dist/js/bootstrap.min.js"
             ],
 ```
+Now, we are done from the installation, and we can use bootstrap in our project and make some stylish.
+
+Second, we want to create a new component for the header. The reason for doing it is to divide our project into understandable sections, and thus, it is going to be easy to make some changes later.
+To do so, we are going to use the next command in the Terminal. 
+```sh
+$ ng generate component header
+or
+$ ng g c header
+```
+This command will help us create a folder called header, which contains the important files we need. The next step is to add our new compnent to other components, and to add it we could reference it by **app-header**. 
+```sh
+<app-header></app-header>
+```
+
 # Input/Output
 # Conclusion
