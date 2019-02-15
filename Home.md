@@ -13,6 +13,7 @@ For this lab exercise 3, we will use API files again, and then we are going to s
 - Install bootstrap.
 - Install jquery.
 - Install popper.
+- Install font-awesome.
 ## 2- Creation
 - Create a header component.
 - Create a home page.
@@ -30,7 +31,8 @@ Then we are going to open angular.json to add them there. After finding styles a
 ```sh
    "styles": [
               "src/styles.css",
-              "./node_modules/bootstrap/dist/css/bootstrap.min.css"
+              "./node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "./node_modules/font-awesome/css/font-awesome.min.css"
             ],
             "scripts": [
               "./node_modules/jquery/dist/jquery.slim.min.js",
