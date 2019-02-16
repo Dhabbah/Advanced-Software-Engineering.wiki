@@ -53,6 +53,22 @@ This command will help us create a folder called header, which contains the impo
 ```sh
 <app-header></app-header>
 ```
+Now, it is time to create the other components:
+```sh
+$ ng generate component home
+$ ng generate component login
+$ ng generate component register
+or
+$ ng g c home
+$ ng g c login
+$ ng g c register
+```
+**Third** To link our pages together, we have to create a routing module by using the following coming and do the configuration.
+```sh
+ng generate module app-routing --module app --flat
+```
+We import this routing module into our **app-module**.
+
 
 # Input/Output
 # Conclusion
