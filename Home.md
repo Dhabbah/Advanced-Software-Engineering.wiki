@@ -65,7 +65,7 @@ $ ng g c register
 ```
 **Third** To link our pages together, we have to create a routing module by using the following coming and do the configuration.
 ```sh
-ng generate module app-routing --module app --flat
+$ ng generate module app-routing --module app --flat
 ```
 We import this routing module into our **app-module**.
 
