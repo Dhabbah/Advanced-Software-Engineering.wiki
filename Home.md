@@ -57,6 +57,18 @@ $ ng generate module app-routing --module app --flat
 ```
 We import this routing module into our **app-module**.
 
-
+**Fourth** we have created and import a guard auth to prevent any user from opening the home component unless if the user signed in.
+```sh
+$ ng g guard auth
+```
+Shown here our Routes in app-routing. The whole idea is that when the users open up the project, it will redirect to the login page. In addition, by using canActivate, we are using auth guard not to let the users surf the home component.
+```sh
+const appRoutes: Routes = [
+  { path: '', redirectTo: '/login', pathMatch: 'full' },
+  { path: 'home', component: HomeComponent, canActivate: [AuthGuard]},
+  { path: 'register', component: RegisterComponent},
+  { path: 'login', component: LoginComponent},
+];
+```
 # Input/Output
 # Conclusion
