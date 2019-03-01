@@ -91,7 +91,7 @@ store() {
   }
 ```
   - *if (localStorage)*: is to make sure that the browser support localstorage, and if not, it will show this message *Your browser does not support local storage*
- - *localStorage.setItem('FirstName', this.FirstName)*: here is two things. First, we store whatever the value in *this.FirstName* into FirstName by using localStorage.setItem.
+ - *localStorage.setItem('FirstName', this.FirstName)*: We have two things here. First, we store whatever the value in *this.FirstName* into FirstName by using localStorage.setItem.
 - *((this.FirstName != null)*: this is to make sure that the text is not empty.
 ## Home Page
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/hone.JPG )
