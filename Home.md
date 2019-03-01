@@ -6,7 +6,7 @@
 | Khalid Dhabbah| 6 | kmdk2t@mail.umkc.edu |
 
 # Introduction
-For this lab exercise 3, we will use API files again, and then we are going to search for a specific term, which is the **whole chicken**. To do so, we should sign up in Nutritionix's and IBM's sites, so that we could have our keys and use them in our project. The new goal is to create a login form, where no one should open the page of nutrition and IBM until the sign-in function is done. Besides, we are going to use bootstrap and jquery in our pages to get some great features like letting the site adjust in a variety of screens.
+For this lab exercise 3, we will use API files again, and then we are going to search for a specific term, which is the **whole chicken**. To do so, we should sign up in Nutritionix's and Voice RSS' sites, so that we could have our keys and use them in our project. The new goal is to create a login form, where no one should open the page of nutrition and IBM until the sign-in function is done. Besides, we are going to use bootstrap and jquery in our pages to get some great features like letting the site adjust in a variety of screens.
 
 # Objectives
 ## 1- Installation
@@ -95,7 +95,7 @@ store() {
 - *((this.FirstName != null)*: this is to make sure that the text is not empty.
 ## Home Page
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/hone.JPG )
-Here is our home page where the users type the food name. Then the result will come as is showen in the output.
+Here is our home page where the users type the food name. Then the result will come as is shown in the output.
 ## Output
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/result.JPG )
 When we click the submit button, we are calling the function *getNutrition()*
