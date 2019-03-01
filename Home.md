@@ -91,12 +91,27 @@ store() {
   }
 ```
   - *if (localStorage)*: is to make sure that the browser support localstorage, and if not, it will show this message *Your browser does not support local storage*
- - *localStorage.setItem('FirstName', this.FirstName)*: here is two things. First, we store whatever the value in - 
-- *this.FirstName* into FirstName by using localStorage.setItem.
+ - *localStorage.setItem('FirstName', this.FirstName)*: here is two things. First, we store whatever the value in *this.FirstName* into FirstName by using localStorage.setItem.
 - *((this.FirstName != null)*: this is to make sure that the text is not empty.
 ## Home Page
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/hone.JPG )
 Here is our home page where the users type the food name. Then the result will come as is showen in the output.
 ## Output
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/result.JPG )
-# Conclusion
+When we click the submit button, we are calling the function *getNutrition()*
+```sh
+  result2 = 'http://api.voicerss.org/?key=74a35a8a6c0340c19fa923ba62d4d235&hl=en-us&src=' + this.food;
+  ngOnInit() {
+  }
+  getNutrition() {
+    if ((this.food != null)) {
+      this.GetHttp.get('https://api.nutritionix.com/v1_1/search/' +
+        this.food + '?results=0:1&fields=*&appId=1c1ccd2c&appKey=cc82e01a3d45d384c04f28511568c367')
+        .subscribe((result) => {
+          this.result = result;
+          console.log(this.result);
+        });
+    } else { alert('Please type the food name'); }
+```
+This function will allow us to get the data from two different resouce. The first one is from nutritionix, and the second is from voicerss API.
+
