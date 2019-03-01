@@ -76,7 +76,24 @@ const appRoutes: Routes = [
 Users cannot sign in until they register. In addition, they are not able to access the home page and use the service until for sure they signed in.
 ## Register Page
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/register.JPG )
-The information is stored in localstorage.
+The information is stored in localstorage. Here is our function for storing the data.
+```sh
+store() {
+    if (localStorage) {
+      localStorage.setItem('FirstName', this.FirstName);
+      localStorage.setItem('LastName', this.LastName);
+      localStorage.setItem('UserName', this.UserName);
+      localStorage.setItem('Password', this.Password);
+      if ((this.FirstName != null) && (this.LastName != null) && (this.UserName != null) && (this.Password != null)) {
+        alert('Registration Successful'); this.router.navigate(['/login']);  location.reload();
+      } else {alert('Please complete the form'); }
+    } else {alert('Your browser does not support local storage.'); }
+  }
+```
+  - *if (localStorage)*: is to make sure that the browser support localstorage, and if not, it will show this message *Your browser does not support local storage*
+ - *localStorage.setItem('FirstName', this.FirstName)*: here is two things. First, we store whatever the value in - 
+- *this.FirstName* into FirstName by using localStorage.setItem.
+- *((this.FirstName != null)*: this is to make sure that the text is not empty.
 ## Home Page
 ![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/hone.JPG )
 Here is our home page where the users type the food name. Then the result will come as is showen in the output.
