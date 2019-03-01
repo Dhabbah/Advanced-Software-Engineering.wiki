@@ -101,8 +101,6 @@ Here is our home page where the users type the food name. Then the result will c
 When we click the submit button, we are calling the function *getNutrition()*
 ```sh
   result2 = 'http://api.voicerss.org/?key=74a35a8a6c0340c19fa923ba62d4d235&hl=en-us&src=' + this.food;
-  ngOnInit() {
-  }
   getNutrition() {
     if ((this.food != null)) {
       this.GetHttp.get('https://api.nutritionix.com/v1_1/search/' +
