@@ -71,4 +71,7 @@ const appRoutes: Routes = [
 ];
 ```
 # Input/Output
+![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
+![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
+![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
 # Conclusion
