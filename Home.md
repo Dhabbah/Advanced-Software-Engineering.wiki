@@ -70,8 +70,16 @@ const appRoutes: Routes = [
   { path: 'login', component: LoginComponent},
 ];
 ```
-# Input/Output
-![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
-![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
-![image1](https://github.com/Dhabbah/CS-5551-Tutorial4/blob/master/img/ionic-lab1.JPG?raw=true )
+# Input
+## Login Page
+![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/login.JPG )
+Users cannot sign in until they register. In addition, they are not able to access the home page and use the service until for sure they signed in.
+## Register Page
+![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/register.JPG )
+The information is stored in localstorage.
+## Home Page
+![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/hone.JPG )
+Here is our home page where the users type the food name. Then the result will come as is showen in the output.
+## Output
+![image1](https://raw.githubusercontent.com/Dhabbah/CS-5551-Tutorial3/master/img/result.JPG )
 # Conclusion
